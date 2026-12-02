@@ -1,0 +1,4 @@
+Generic vial product dummy. 
+Scalable. 
+Cylindrical collider.
+Default diameter = 49.8mm, default height = 91.5mm
