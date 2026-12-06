@@ -22,6 +22,10 @@ capped process. A failing check is the author's to fix. A reviewer checks what a
 The project owner approves every new publisher and every new namespace. For a namespace, check that the GitHub
 organization has verified the matching domain, then add it to `namespaces.json` in a pull request of its own.
 
+A namespace may be held for a maker who does not submit their own parts. Its entry names the organization that
+submits (`org`) and who the parts are published as (`name`, `url`). Get the maker's agreement in writing first, and
+settle the name before the first part is listed: a listed part's publisher cannot change.
+
 After a few clean versions, a publisher's later versions under their own namespace may be merged on the checks alone.
 
 ## Takedowns
