@@ -1,0 +1,83 @@
+{
+  "id": "u.cheesesays.vial",
+  "name": "Vial",
+  "category": "Products",
+  "geometry": {
+    "kind": "rig",
+    "links": [
+      {
+        "name": "body",
+        "shape": {
+          "kind": "mesh",
+          "asset": "mesh-1",
+          "sizeParams": [
+            {
+              "axis": 0,
+              "param": "uniScale"
+            },
+            {
+              "axis": 1,
+              "param": "uniScale"
+            },
+            {
+              "axis": 2,
+              "param": "uniScale"
+            }
+          ]
+        },
+        "offset": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "collider",
+        "shape": {
+          "kind": "cylinder",
+          "radius": 0.02492452971637249,
+          "height": 0.0915084183216095,
+          "sizeParams": [
+            {
+              "axis": 0,
+              "param": "uniScale",
+              "scale": 0.02492452971637249
+            },
+            {
+              "axis": 1,
+              "param": "uniScale",
+              "scale": 0.0915084183216095
+            }
+          ]
+        },
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "hidden": true
+      }
+    ],
+    "joints": [],
+    "bounds": {
+      "length": 0.04984905943274498,
+      "width": 0.04984905943274498,
+      "top": 0.04575420916080475
+    }
+  },
+  "assets": [
+    {
+      "id": "mesh-1",
+      "mime": "model/gltf-binary",
+      "file": "assets/01e78d11184c08265c424a1cc8104f5c430610e505c2780b34ab6c36a74a36d4.glb"
+    }
+  ],
+  "cargo": {
+    "friction": 0.6,
+    "massParam": "mass"
+  },
+  "sdk": {
+    "level": 23,
+    "of": "v2:8975:19gt7mn9u89"
+  }
+}
